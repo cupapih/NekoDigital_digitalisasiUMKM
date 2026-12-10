@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout Pesanan — NekoDigital</title>
+  <meta name="description" content="Lengkapi data pesanan dan pilih layanan digital NekoDigital.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="checkout" data-base="">
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a><span class="sep">/</span>
+          <a href="layanan.html">Layanan</a><span class="sep">/</span>
+          <span>Checkout</span>
+        </div>
+        <span class="pill"><span class="pill-dot"></span> Langkah 1 dari 2</span>
+        <h1 style="margin-top:14px">Checkout Pemesanan</h1>
+        <p>Isi data pelanggan dan kebutuhan proyek. Setelah pesanan dibuat, Anda akan diarahkan ke halaman pembayaran.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="checkout-grid">
+          <form class="card card-pad" id="checkout-form" novalidate>
+            <div class="flex items-center justify-between gap-3 flex-wrap" style="margin-bottom:22px">
+              <div>
+                <h2 style="font-size:1.2rem">Data Pemesan</h2>
+                <p class="text-muted" style="font-size:.86rem;margin-top:4px">Data ini akan digunakan pada invoice dan komunikasi proyek.</p>
+              </div>
+              <span class="tag tag-gray">Data Anda aman</span>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="checkout-name">Nama Pelanggan <span class="req">*</span></label>
+                <input class="input" id="checkout-name" name="customer_name" type="text" required>
+              </div>
+              <div class="field">
+                <label for="checkout-email">Email <span class="req">*</span></label>
+                <input class="input" id="checkout-email" name="customer_email" type="email" required>
+              </div>
+              <div class="field">
+                <label for="checkout-phone">No. WhatsApp <span class="req">*</span></label>
+                <input class="input" id="checkout-phone" name="customer_phone" type="tel" required>
+              </div>
+              <div class="field">
+                <label for="checkout-company">Nama Usaha</label>
+                <input class="input" id="checkout-company" name="company_name" type="text" placeholder="Nama bisnis / UMKM">
+              </div>
+            </div>
+
+            <div class="field" style="margin-top:18px">
+              <label for="checkout-address">Alamat</label>
+              <textarea class="textarea" id="checkout-address" name="address" placeholder="Alamat lengkap untuk kebutuhan invoice"></textarea>
+            </div>
+
+            <hr class="divider" style="margin-block:26px">
+
+            <h2 style="font-size:1.12rem;margin-bottom:16px">Detail Layanan</h2>
+            <div class="form-grid">
+              <div class="field">
+                <label for="checkout-service">Layanan <span class="req">*</span></label>
+                <select class="select" id="checkout-service" name="service_id" required></select>
+              </div>
+              <div class="field">
+                <label for="checkout-package">Paket (opsional)</label>
+                <select class="select" id="checkout-package" name="package_id"></select>
+              </div>
+            </div>
+
+            <div class="field" style="margin-top:18px">
+              <label for="checkout-requirements">Deskripsi Kebutuhan <span class="req">*</span></label>
+              <textarea class="textarea" id="checkout-requirements" name="requirements" placeholder="Ceritakan tujuan website, target audiens, fitur yang dibutuhkan, dan referensi yang Anda sukai." required></textarea>
+              <span class="hint">Semakin detail brief Anda, semakin cepat proses pengerjaan.</span>
+            </div>
+
+            <div class="field" style="margin-top:18px">
+              <label for="checkout-notes">Catatan Tambahan</label>
+              <textarea class="textarea" id="checkout-notes" name="notes" placeholder="Contoh: deadline tertentu, warna brand, atau permintaan khusus."></textarea>
+            </div>
+
+            <div class="summary-note" style="margin-top:22px">
+              <span>Dengan membuat pesanan, invoice akan otomatis diterbitkan dan Anda dapat memilih metode pembayaran pada langkah berikutnya.</span>
+            </div>
+
+            <div class="flex flex-wrap gap-2 items-center" style="margin-top:24px">
+              <button class="btn btn-primary" type="submit">Buat Pesanan &amp; Invoice →</button>
+              <a class="btn btn-outline" href="layanan.html">Kembali ke Layanan</a>
+            </div>
+          </form>
+
+          <aside class="card card-pad summary-card">
+            <div class="text-muted" style="font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase">Ringkasan Pesanan</div>
+            <h3 style="font-size:1.12rem;margin-top:10px" id="sum-service">Pilih layanan</h3>
+            <div class="text-muted" style="font-size:.82rem;margin-top:3px" id="sum-package">Tanpa paket</div>
+
+            <hr class="divider">
+
+            <div class="summary-row"><span>Durasi pengerjaan</span><strong id="sum-duration">-</strong></div>
+            <div class="summary-row"><span>Subtotal</span><strong id="sum-subtotal">Rp 0</strong></div>
+            <div class="summary-row"><span>Biaya tambahan</span><strong>Rp 0</strong></div>
+            <div class="summary-total"><span>Total</span><strong id="sum-total">Rp 0</strong></div>
+
+            <div class="summary-note">
+              <span>Harga belum termasuk domain dan hosting (opsional), dapat dikonsultasikan dengan tim kami.</span>
+            </div>
+
+            <div class="kv" style="margin-top:20px">
+              <div class="kv-row"><span>Pembayaran</span><strong>QRIS / Transfer / E-Wallet</strong></div>
+              <div class="kv-row"><span>Invoice</span><strong>Otomatis</strong></div>
+              <div class="kv-row"><span>Support</span><strong>Setelah launch</strong></div>
+            </div>
+
+            <input type="hidden" id="sum-service-name" name="service_name" value="">
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

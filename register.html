@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daftar — NekoDigital</title>
+  <meta name="description" content="Buat akun NekoDigital dan mulai digitalisasi bisnis UMKM Anda.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="register" data-base="">
+
+  <main>
+    <section class="auth-wrap">
+      <div class="container">
+        <div class="auth-card">
+          <aside class="auth-aside">
+            <span class="pill pill-on-dark" style="align-self:flex-start"><span class="pill-dot"></span> Mulai Gratis</span>
+            <h2>Bangun kehadiran digital bisnis Anda hari ini.</h2>
+            <p>Satu akun untuk mengelola semua kebutuhan digital UMKM Anda bersama NekoDigital.</p>
+            <ul class="auth-points">
+              <li><span class="auth-check">✓</span><span>Konsultasi awal tanpa biaya</span></li>
+              <li><span class="auth-check">✓</span><span>Harga transparan dan estimasi jelas</span></li>
+              <li><span class="auth-check">✓</span><span>Pantau proyek dari dashboard pelanggan</span></li>
+            </ul>
+            <div class="auth-demo">
+              <strong style="color:#fff;display:block;margin-bottom:4px">Sudah punya akun?</strong>
+              <div>Masuk untuk melihat pesanan dan invoice Anda.</div>
+              <a href="login.html" id="register-login-link" style="color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:2px;display:inline-block;margin-top:6px">Login sekarang →</a>
+            </div>
+          </aside>
+
+          <div class="auth-form">
+            <h1>Buat akun baru</h1>
+            <p class="sub">Isi data singkat berikut untuk mulai memesan layanan.</p>
+
+            <form id="register-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="reg-name">Nama Lengkap <span class="req">*</span></label>
+                  <input class="input" id="reg-name" name="name" type="text" placeholder="Nama Anda" autocomplete="name" required>
+                </div>
+                <div class="field">
+                  <label for="reg-phone">No. WhatsApp</label>
+                  <input class="input" id="reg-phone" name="phone" type="tel" placeholder="08xxxxxxxxxx" autocomplete="tel">
+                </div>
+              </div>
+              <div class="field">
+                <label for="reg-email">Email <span class="req">*</span></label>
+                <input class="input" id="reg-email" name="email" type="email" placeholder="nama@email.com" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="reg-company">Nama Usaha</label>
+                <input class="input" id="reg-company" name="company_name" type="text" placeholder="Contoh: Toko Kopi Anda" autocomplete="organization">
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="reg-password">Password <span class="req">*</span></label>
+                  <input class="input" id="reg-password" name="password" type="password" placeholder="Minimal 6 karakter" autocomplete="new-password" required>
+                </div>
+                <div class="field">
+                  <label for="reg-password-confirm">Konfirmasi Password <span class="req">*</span></label>
+                  <input class="input" id="reg-password-confirm" name="password_confirmation" type="password" placeholder="Ulangi password" autocomplete="new-password" required>
+                </div>
+              </div>
+              <div class="form-error" id="register-error" role="alert"></div>
+              <button class="btn btn-primary btn-block" type="submit">Daftar Sekarang</button>
+              <p class="text-muted" style="font-size:.76rem;text-align:center">Dengan mendaftar, Anda menyetujui ketentuan layanan NekoDigital.</p>
+            </form>
+
+            <p class="auth-alt">Sudah punya akun? <a href="login.html" id="register-login-link-bottom">Masuk di sini</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layanan — NekoDigital</title>
+  <meta name="description" content="Pilih layanan digital untuk UMKM: website, branding, social media management, dan SEO.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="services" data-base="">
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a><span class="sep">/</span><span>Layanan</span>
+        </div>
+        <span class="pill"><span class="pill-dot"></span> Solusi Digital UMKM</span>
+        <h1 style="margin-top:14px">Layanan yang tepat untuk bisnis Anda.</h1>
+        <p>Dari website profesional sampai strategi pemasaran digital — pilih layanan yang paling sesuai dengan tahap pertumbuhan bisnis Anda.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card" style="padding:18px 20px;margin-bottom:28px;display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+          <div class="input-group" style="flex:1;min-width:240px">
+            <input class="input" id="service-search" type="search" placeholder="Cari layanan, fitur, atau kebutuhan Anda..." aria-label="Cari layanan">
+          </div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="text-muted" id="service-count" style="font-size:.84rem">6 layanan</span>
+            <select class="select" id="service-sort" aria-label="Urutkan layanan" style="min-width:190px">
+              <option value="default">Urutan default</option>
+              <option value="price-asc">Harga terendah</option>
+              <option value="price-desc">Harga tertinggi</option>
+              <option value="name">Nama A–Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid cols-3" id="services-grid"></div>
+
+        <div class="cta-banner reveal" style="margin-top:56px">
+          <h2>Belum yakin pilih yang mana?</h2>
+          <p>Ceritakan kebutuhan bisnis Anda. Tim kami akan membantu menemukan solusi yang paling pas.</p>
+          <a class="btn btn-white btn-lg" href="checkout.html">Konsultasi Gratis →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm section-alt">
+      <div class="container">
+        <div class="grid cols-4">
+          <div class="card feature-card reveal">
+            <div class="feature-icon">⚡</div>
+            <h4>Proses Cepat</h4>
+            <p>Pengerjaan terstruktur dengan estimasi waktu yang jelas.</p>
+          </div>
+          <div class="card feature-card reveal">
+            <div class="feature-icon">🎯</div>
+            <h4>Fokus Hasil</h4>
+            <p>Dirancang untuk membantu bisnis Anda lebih mudah ditemukan dan dipercaya.</p>
+          </div>
+          <div class="card feature-card reveal">
+            <div class="feature-icon">🤝</div>
+            <h4>Pendampingan</h4>
+            <p>Komunikasi mudah dan support setelah proyek selesai.</p>
+          </div>
+          <div class="card feature-card reveal">
+            <div class="feature-icon">💎</div>
+            <h4>Harga Transparan</h4>
+            <p>Estimasi biaya jelas sejak awal, tanpa biaya tersembunyi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
