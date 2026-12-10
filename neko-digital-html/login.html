@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login — NekoDigital</title>
+  <meta name="description" content="Masuk ke akun NekoDigital untuk memantau pesanan, invoice, dan progres proyek Anda.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="login" data-base="">
+
+  <main>
+    <section class="auth-wrap">
+      <div class="container">
+        <div class="auth-card">
+          <aside class="auth-aside">
+            <span class="pill pill-on-dark" style="align-self:flex-start"><span class="pill-dot"></span> Portal Pelanggan</span>
+            <h2>Kelola proyek digital Anda dalam satu tempat.</h2>
+            <p>Pantau pesanan, pembayaran, invoice, dan progres pengerjaan kapan saja.</p>
+            <ul class="auth-points">
+              <li><span class="auth-check">✓</span><span>Dashboard pesanan yang rapi dan transparan</span></li>
+              <li><span class="auth-check">✓</span><span>Invoice dan status pembayaran real-time</span></li>
+              <li><span class="auth-check">✓</span><span>Timeline progres proyek yang mudah dipantau</span></li>
+            </ul>
+            <div class="auth-demo">
+              <strong style="color:#fff;display:block;margin-bottom:4px">Akun demo</strong>
+              <div>Pelanggan: <button type="button" data-demo="customer">customer@nekodigital.id</button></div>
+              <div>Admin: <button type="button" data-demo="admin">admin@nekodigital.id</button></div>
+              <div style="margin-top:6px">Password: <strong style="color:#fff">password</strong></div>
+            </div>
+          </aside>
+
+          <div class="auth-form">
+            <h1>Masuk ke akun Anda</h1>
+            <p class="sub">Gunakan email dan password yang sudah terdaftar.</p>
+
+            <form id="login-form" novalidate>
+              <div class="field">
+                <label for="login-email">Email</label>
+                <input class="input" id="login-email" name="email" type="email" placeholder="nama@email.com" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="login-password">Password</label>
+                <div class="input-group">
+                  <input class="input" id="login-password" name="password" type="password" placeholder="Masukkan password" autocomplete="current-password" required>
+                  <button class="input-action" id="toggle-password" type="button" aria-label="Tampilkan password"></button>
+                </div>
+              </div>
+              <div class="form-error" id="login-error" role="alert"></div>
+              <button class="btn btn-primary btn-block" type="submit">Masuk</button>
+            </form>
+
+            <p class="auth-alt">Belum punya akun? <a href="register.html" id="login-register-link">Daftar gratis</a></p>
+            <div class="summary-note" style="margin-top:18px">
+              <span>Data demo disimpan di browser Anda. <button class="btn-ghost" type="button" id="reset-demo" style="padding:0;font-size:inherit;font-weight:700">Reset data demo</button></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
